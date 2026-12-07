@@ -103,10 +103,10 @@ function page(s, prev, next) {
 '  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7143828779500885" crossorigin="anonymous"></script>\n' +
 '  <link rel="stylesheet" href="/css/style.css">\n</head>\n<body>\n  <header id="site-header"></header>\n\n' +
 '  <main class="post-wrap">\n' +
-'    <nav class="crumbs"><a href="/">홈</a> · <a href="/category.html?cat=fortune">사주·운세</a> · <a href="/posts/zodiac-sign.html">별자리</a></nav>\n' +
+'    <nav class="crumbs"><a href="/">홈</a> · <a href="/category.html?cat=fortune">별자리·MBTI</a> · <a href="/posts/zodiac-sign.html">별자리</a></nav>\n' +
 '    <article class="post">\n' +
 '      <h1>' + s.ko + '(' + s.symbol + ') 완전정리 — 성격·궁합·오늘의 운세</h1>\n' +
-'      <p class="post-meta"><span class="cat-badge" style="--cat:#7048e8">🔮 사주·운세</span> · 한국인계산기</p>\n' +
+'      <p class="post-meta"><span class="cat-badge" style="--cat:#7048e8">🔮 별자리·MBTI</span> · 한국인계산기</p>\n' +
 '      <p class="lead"><strong>' + s.ko + '</strong>(' + s.p + ', ' + ELEMOJI[s.el] + ' ' + s.el + ' 원소)의 성격과 강점·약점, 연애·직업·재물운, 잘 맞는 별자리, 그리고 <strong>오늘의 ' + s.ko + ' 운세</strong>까지 정리했습니다. (운세는 재미로 참고해 주세요.)</p>\n' +
 '      <div class="today-box" id="todayBox"></div>\n' +
 '      <h2>' + s.ko + ' 기본 정보</h2>\n' +
@@ -125,7 +125,7 @@ function page(s, prev, next) {
 '      <h2>' + s.ko + ' 궁합</h2>\n' +
 '      <p><strong>잘 맞는 별자리</strong></p><div class="zs-chips">' + chips(s.best, "good") + '</div>\n' +
 '      <p style="margin-top:10px"><strong>조심할 별자리</strong></p><div class="zs-chips">' + chips(s.worst, "bad") + '</div>\n' +
-'      <div class="callout">💡 상대와의 <strong>궁합 점수</strong>가 궁금하면 <a href="/posts/zodiac-sign.html">별자리 궁합 도구</a>에서 바로 확인하세요. 생일로 <a href="/posts/zodiac-year-age.html">띠·나이</a>, 성향은 <a href="/posts/mbti-compatibility.html">MBTI 궁합</a>, 타고난 기질은 <a href="/saju/">무료 사주풀이</a>도 함께 보면 좋습니다.</div>\n' +
+'      <div class="callout">💡 상대와의 <strong>궁합 점수</strong>가 궁금하면 <a href="/posts/zodiac-sign.html">별자리 궁합 도구</a>에서 바로 확인하세요. 생일로 <a href="/posts/zodiac-year-age.html">띠·나이</a>, 성향은 <a href="/posts/mbti-compatibility.html">MBTI 궁합</a>도 함께 보면 좋습니다.</div>\n' +
 '      <h2>자주 묻는 질문</h2>\n' +
 '      <h3>Q. ' + s.ko + '는 몇 월생인가요?</h3>\n      <p>' + s.ko + '는 양력 <strong>' + s.p + '</strong>에 태어난 사람입니다. 경계일에 태어났다면 해에 따라 하루 차이가 날 수 있습니다.</p>\n' +
 '      <h3>Q. ' + s.ko + '와 가장 잘 맞는 별자리는?</h3>\n      <p>전통적으로 <strong>' + s.best.join("·") + '</strong>와 잘 맞는다고 봅니다. 다만 궁합은 재미로 보는 참고이며 실제 관계는 서로의 노력이 가장 중요합니다.</p>\n' +
