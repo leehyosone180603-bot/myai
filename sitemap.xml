@@ -1,12 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://calcbox.kr/</loc><lastmod>2026-11-21</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://calcbox.kr/about.html</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://calcbox.kr/contact.html</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://calcbox.kr/privacy.html</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://calcbox.kr/terms.html</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://calcbox.kr/category.html?cat=food</loc><lastmod>2026-11-21</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://calcbox.kr/category.html?cat=info</loc><lastmod>2026-11-21</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://calcbox.kr/</loc><lastmod>2026-12-09</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://calcbox.kr/about.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://calcbox.kr/contact.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://calcbox.kr/privacy.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://calcbox.kr/terms.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://calcbox.kr/category.html?cat=food</loc><lastmod>2026-12-09</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://calcbox.kr/category.html?cat=info</loc><lastmod>2026-12-09</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://calcbox.kr/posts/cervical-disc-symptoms.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://calcbox.kr/posts/rotator-cuff-pain.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://calcbox.kr/posts/shin-splints-pain.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://calcbox.kr/posts/tennis-golfer-elbow.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://calcbox.kr/posts/dequervain-wrist.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://calcbox.kr/posts/cubital-tunnel-numbness.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://calcbox.kr/posts/trigger-finger.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://calcbox.kr/posts/disc-vs-stenosis.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://calcbox.kr/posts/sciatica-leg-pain.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://calcbox.kr/posts/hip-joint-pain.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://calcbox.kr/posts/tailbone-pain.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://calcbox.kr/posts/achilles-tendinitis.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://calcbox.kr/posts/night-leg-cramps.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://calcbox.kr/posts/ankle-sprain-care.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://calcbox.kr/posts/bunion-foot-pain.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://calcbox.kr/posts/peripheral-neuropathy.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://calcbox.kr/posts/postherpetic-neuralgia.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://calcbox.kr/posts/trigeminal-neuralgia.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://calcbox.kr/posts/bells-palsy-response.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://calcbox.kr/posts/headache-location-guide.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://calcbox.kr/posts/winter-radish-benefits.html</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://calcbox.kr/posts/stroke-warning-signs.html</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://calcbox.kr/posts/ginger-tea-benefits.html</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
